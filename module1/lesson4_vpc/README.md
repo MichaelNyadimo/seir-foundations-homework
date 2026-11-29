@@ -116,5 +116,5 @@ The hardest part of the VPC design was planning the subnet CIDR ranges so that a
 
 **Elastic IPs:** checked
 
-**VPC:** Pending deletion
+**VPC:** checked
 
