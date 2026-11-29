@@ -76,7 +76,7 @@ The hardest part of the VPC design was planning the subnet CIDR ranges so that a
 
 | Screenshot | Status |
 |---|---|
-| Maarek_Section27_quiz.jpg | Pending |
+| Maarek_Section27_quiz.jpg | Captured |
 | public_subnet_a.jpg | Captured |
 | public_subnet_b.jpg | Captured |
 | public_subnet_c.jpg | Captured |
