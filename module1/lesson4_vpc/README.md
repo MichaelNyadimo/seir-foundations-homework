@@ -95,7 +95,7 @@ The hardest part of the VPC design was planning the subnet CIDR ranges so that a
 - [x] HTTP security group configured
 - [x] Three EC2 web pages verified
 - [x] Three public subnet screenshots captured
-- [ ] Maarek Section 27 quiz screenshot saved
+- [x] Maarek Section 27 quiz screenshot saved
 - [x] Cisco Binary Game screenshot saved
 - [x] Subnetting practice completed (20 questions)
 - [x] Lesson 4 notes completed
