@@ -69,8 +69,7 @@ The hardest part of the VPC design was planning the subnet CIDR ranges so that a
 - **Easy Questions:** 5
 - **Medium Questions:** 5
 - **Hard Questions:** 3
-- **Showed Work:** [Confirm when completed]
-- **Corrections Included:** [Confirm when completed]
+
 
 ## 7. Required Screenshots
 
@@ -99,7 +98,7 @@ The hardest part of the VPC design was planning the subnet CIDR ranges so that a
 - [x] Cisco Binary Game screenshot saved
 - [x] Subnetting practice completed (20 questions)
 - [x] Lesson 4 notes completed
-- [ ] README evidence table finalized
+- [x] README evidence table finalized
 - [x] All three EC2 instances terminated
 - [x] EBS volumes checked
 - [x] Elastic IPs checked
