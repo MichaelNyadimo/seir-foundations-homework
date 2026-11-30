@@ -56,9 +56,9 @@ The hardest part of the VPC design was planning the subnet CIDR ranges so that a
 
 ## 5. Cisco Binary Game
 
-- **High Score:** [Enter your high score]
-- **First-Try Score:** [Enter score] / 20
-- **Longest Question:** [Enter question or subnetting challenge]
+- High Score: 3,700 points
+- First-Try Score: 2,250 points
+- Longest Question: The hard “Design under constraints” subnetting challenge: divide the 10.50.0.0/16 network into 3 public subnets supporting at least 200 usable IPs each and 6 private subnets supporting at least 1,000 usable IPs each, across 3 Availability Zones, without overlapping CIDR ranges.
 
 **Screenshot:** `binary_game_high_score.jpg`
 
