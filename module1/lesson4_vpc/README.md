@@ -48,7 +48,7 @@
 | Instance ID | `i-0e9803df0bc37e6c0` | `i-085b1865d6b559e19` | `i-00a03a8168c825ef2` |
 | Public IPv4 DNS | ec2-34-201-29-66.compute-1.amazonaws.com | ec2-18-205-28-11.compute-1.amazonaws.com | ec2-18-234-226-152.compute-1.amazonaws.com |
 | Screenshot | public_subnet_a.jpg | public_subnet_b.jpg | public_subnet_c.jpg |
-| Terminated | Pending cleanup | Pending cleanup | Pending cleanup |
+| Terminated | Terminated | Terminated | Terminated |
 
 ## 3. EC2 Deployment Reflection
 
