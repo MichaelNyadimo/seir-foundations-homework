@@ -94,7 +94,15 @@ Pending. Record one actual `OVERLAPS` line from the script output.
 | Public B | `i-085b1865d6b559e19` |
 | Public C | `i-00a03a8168c825ef2` |
 
+### BAM 7.1 — Manual subnet calculations
 
+I manually calculated two subnet ranges before running the validation script.
 
-Record the three original public EC2 instance IDs here.
+- Public A (10.1.1.0/24): Mask 255.255.255.0, 256 total addresses, 251 AWS-usable addresses.
+- Private A (10.1.11.0/24): Mask 255.255.255.0, 256 total addresses, 251 AWS-usable addresses.
 
+The script agreed with my calculations. Both calculations were correct because a /24 subnet contains 256 total addresses, and AWS reserves 5 addresses in each subnet, leaving 251 usable addresses.
+
+public-a 10.1.1.0/24 OVERLAPS public-b 10.1.1.0/24
+
+I deliberately changed public-b to use the same CIDR range as public-a. The script detected the overlap and reported the exact conflict. This demonstrated why subnet CIDR ranges must be unique and non-overlapping.
