@@ -43,10 +43,9 @@
 |---|---|---|---|
 | Availability Zone | us-east-1a | us-east-1b | us-east-1c |
 | Public Subnet CIDR | 10.1.1.0/24 | 10.1.2.0/24 | 10.1.3.0/24 |
-| Private IPv4 | 10.1.1.109 | 10.1.2.93 | 10.1.3.252 |
 | VPC ID | vpc-00d87c055bb298914 | vpc-00d87c055bb298914 | vpc-00d87c055bb298914 |
 | Instance ID | `i-0e9803df0bc37e6c0` | `i-085b1865d6b559e19` | `i-00a03a8168c825ef2` |
-| Public IPv4 DNS | ec2-34-201-29-66.compute-1.amazonaws.com | ec2-18-205-28-11.compute-1.amazonaws.com | ec2-18-234-226-152.compute-1.amazonaws.com |
+| Public Host IP | ec2-34-201-29-66.compute-1.amazonaws.com | ec2-18-205-28-11.compute-1.amazonaws.com | ec2-54-234-56-92.compute-1.amazonaws.com |
 | Screenshot | public_subnet_a.jpg | public_subnet_b.jpg | public_subnet_c.jpg |
 | Terminated | Terminated | Terminated | Terminated |
 
@@ -125,4 +124,3 @@ The hardest part of the VPC design was planning the subnet CIDR ranges so that a
 **Elastic IPs:** deleted
 
 **VPC:** `vpc-00d87c055bb298914` — deleted
-
