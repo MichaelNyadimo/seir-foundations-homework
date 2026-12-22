@@ -74,7 +74,7 @@ Deploying EC2 instances across three different public subnets allows them to ope
 
 
 
-Pending execution of the instructor's `check\_my\_vpc.py` script.
+Completed: Ran `py check_my_vpc.py`; output confirmed PLAN OK with 3 public and 6 private subnets.
 
 
 
@@ -82,7 +82,7 @@ Pending execution of the instructor's `check\_my\_vpc.py` script.
 
 
 
-Pending. Record one actual `OVERLAPS` line from the script output.
+Completed: Deliberate overlap test detected `public-a 10.1.1.0/24 OVERLAPS public-b 10.1.1.0/24`.
 
 
 
@@ -106,3 +106,14 @@ The script agreed with my calculations. Both calculations were correct because a
 public-a 10.1.1.0/24 OVERLAPS public-b 10.1.1.0/24
 
 I deliberately changed public-b to use the same CIDR range as public-a. The script detected the overlap and reported the exact conflict. This demonstrated why subnet CIDR ranges must be unique and non-overlapping.
+
+## BAM_7.7 — Runbook Steps 0–3
+
+- Platform: Windows Git Bash.
+- AWS CLI: Version check completed; AWS identity command executed.
+- Bash: Version check completed.
+- Script: Downloaded `create_balerica_vpc.sh` from the official SEIR-Foundations repository.
+- Validation: `bash -n create_balerica_vpc.sh` passed with no syntax errors.
+- No AWS resources were created; the script was not executed.
+- Python note: `python3` was unavailable; `py` works.
+- Evidence: `screenshots/BAM_7.7.jpg`

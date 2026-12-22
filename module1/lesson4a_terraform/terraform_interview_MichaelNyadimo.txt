@@ -1,0 +1,50 @@
+11.1 Easy — Questions 1–3
+1. What is Infrastructure as Code, and what problem does Terraform solve?
+
+"Infrastructure as Code means managing infrastructure through configuration files instead of manually clicking through a cloud console. Terraform makes infrastructure repeatable, consistent, and easier to version-control."
+
+2. Walk me through IPAD.
+
+"Init downloads the required providers and prepares the project. Plan previews the changes. Apply makes those changes to real infrastructure, and Destroy removes the managed infrastructure. Only apply and destroy change the actual infrastructure."
+
+3. What is a provider, and what does ~> 3.0 mean?
+
+Its in the 0-Auth.tf. A provider is the plugin used to translate the code to AWS. Version 3.0 means that is the version of the plugin. If it is equal to that or newer, it will be understood. Older versions will not work.
+
+11.2 Medium — Questions 4–9
+4. What is Terraform state?
+
+"State is Terraform's record of the infrastructure it manages. It will store the resource information and IDs so Terraform knows what exists and what doesn't. It shouldn't go into a public Git repository because it can expose sensitive information about your infrastructure."
+
+5. Why use a remote S3 backend?
+
+"S3 lets the team share and securely store Terraform state instead of keeping it only on one computer. Bucket versioning lets us recover previous state versions, while use_lockfile prevents multiple people from modifying state at the same time."
+
+6. What happens if you rename aws_vpc.app1 to aws_vpc.run01?
+
+The plan shows 1 to add, 0 to change, and 1 to destroy. Terraform sees two different resources and destroys the old one with the new one defined. I renamed it but Terraform sees a new one and an old one to destroy.."
+
+7. How does Terraform know to create the VPC before the subnets?
+
+"Terraform understands dependencies through resource references. Since the subnets reference the VPC ID, it knows to create the VPC first. depends_on makes an additional dependency explicit when Terraform can't automatically detect it, such as a NAT gateway depending on the internet gateway attachment."
+
+8. What's the difference between a normal plan and a saved plan?
+
+"A normal plan previews changes, but a saved plan lets you apply the exact changes that were reviewed. With terraform plan -out=FILE, we save the plan and apply that file later. That's important for change control because it provides a consistent, reviewable deployment."
+
+9. What happens if a teammate changes a route table manually in AWS?
+
+"Terraform detects the difference between the configuration and the actual infrastructure during the next plan. That's called configuration drift. The team should investigate the change, update the Terraform configuration if it's intentional, and bring the infrastructure back into alignment."
+
+11.3 Hard — Questions 10–12
+10. How would you reuse the same network for dev, staging, and prod?
+ I would create a reusable terraform module for the network then use separate environment directories. We can also terraform workspaces which have the same config but separate states. I would use the one with the best isolation which in the case would be the modules.
+
+
+11. What happens if the Availability Zone containing the NAT gateway fails?
+
+If the private subnets fail then we lose outbound internet access. I would create one NAT per availability  zone  and route each private subnet through its local gateway. Terraform can also plan two additional NAT gateways, two Elastic IPs, and updated routes.
+
+12. What if Terraform apply fails halfway through?
+
+"Terraform may have already created some resources, and those successful changes should be recorded in state. I would inspect the state, check AWS to see what was actually created, fix the problem, and run another plan before applying again. I would never delete the state file or blindly recreate resources, because that could leave unmanaged infrastructure or cause conflicts."

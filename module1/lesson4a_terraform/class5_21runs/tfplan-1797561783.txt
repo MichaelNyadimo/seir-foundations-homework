@@ -1,0 +1,217 @@
+
+Terraform used the selected providers to generate the following execution
+plan. Resource actions are indicated with the following symbols:
+  + create
+
+Terraform will perform the following actions:
+
+  # aws_nat_gateway.nat will be created
+  + resource "aws_nat_gateway" "nat" {
+      + allocation_id        = "eipalloc-06893bcca4d6cd756"
+      + connectivity_type    = "public"
+      + id                   = (known after apply)
+      + network_interface_id = (known after apply)
+      + private_ip           = (known after apply)
+      + public_ip            = (known after apply)
+      + subnet_id            = (known after apply)
+      + tags                 = {
+          + "Name" = "nat"
+        }
+      + tags_all             = {
+          + "Name" = "nat"
+        }
+    }
+
+  # aws_route_table_association.private_a will be created
+  + resource "aws_route_table_association" "private_a" {
+      + id             = (known after apply)
+      + route_table_id = "rtb-05fb1daea3e7eae74"
+      + subnet_id      = (known after apply)
+    }
+
+  # aws_route_table_association.private_b will be created
+  + resource "aws_route_table_association" "private_b" {
+      + id             = (known after apply)
+      + route_table_id = "rtb-05fb1daea3e7eae74"
+      + subnet_id      = (known after apply)
+    }
+
+  # aws_route_table_association.private_c will be created
+  + resource "aws_route_table_association" "private_c" {
+      + id             = (known after apply)
+      + route_table_id = "rtb-05fb1daea3e7eae74"
+      + subnet_id      = (known after apply)
+    }
+
+  # aws_route_table_association.public_a will be created
+  + resource "aws_route_table_association" "public_a" {
+      + id             = (known after apply)
+      + route_table_id = "rtb-04894f9f0c6ce5a86"
+      + subnet_id      = (known after apply)
+    }
+
+  # aws_route_table_association.public_b will be created
+  + resource "aws_route_table_association" "public_b" {
+      + id             = (known after apply)
+      + route_table_id = "rtb-04894f9f0c6ce5a86"
+      + subnet_id      = (known after apply)
+    }
+
+  # aws_route_table_association.public_c will be created
+  + resource "aws_route_table_association" "public_c" {
+      + id             = (known after apply)
+      + route_table_id = "rtb-04894f9f0c6ce5a86"
+      + subnet_id      = (known after apply)
+    }
+
+  # aws_subnet.private_a will be created
+  + resource "aws_subnet" "private_a" {
+      + arn                                            = (known after apply)
+      + assign_ipv6_address_on_creation                = false
+      + availability_zone                              = "eu-west-1a"
+      + availability_zone_id                           = (known after apply)
+      + cidr_block                                     = "10.1.11.0/24"
+      + enable_dns64                                   = false
+      + enable_resource_name_dns_a_record_on_launch    = false
+      + enable_resource_name_dns_aaaa_record_on_launch = false
+      + id                                             = (known after apply)
+      + ipv6_cidr_block_association_id                 = (known after apply)
+      + ipv6_native                                    = false
+      + map_public_ip_on_launch                        = false
+      + owner_id                                       = (known after apply)
+      + private_dns_hostname_type_on_launch            = (known after apply)
+      + tags                                           = {
+          + "Name" = "private-a"
+        }
+      + tags_all                                       = {
+          + "Name" = "private-a"
+        }
+      + vpc_id                                         = "vpc-0996ad4e959b3da71"
+    }
+
+  # aws_subnet.private_b will be created
+  + resource "aws_subnet" "private_b" {
+      + arn                                            = (known after apply)
+      + assign_ipv6_address_on_creation                = false
+      + availability_zone                              = "eu-west-1b"
+      + availability_zone_id                           = (known after apply)
+      + cidr_block                                     = "10.1.12.0/24"
+      + enable_dns64                                   = false
+      + enable_resource_name_dns_a_record_on_launch    = false
+      + enable_resource_name_dns_aaaa_record_on_launch = false
+      + id                                             = (known after apply)
+      + ipv6_cidr_block_association_id                 = (known after apply)
+      + ipv6_native                                    = false
+      + map_public_ip_on_launch                        = false
+      + owner_id                                       = (known after apply)
+      + private_dns_hostname_type_on_launch            = (known after apply)
+      + tags                                           = {
+          + "Name" = "private-b"
+        }
+      + tags_all                                       = {
+          + "Name" = "private-b"
+        }
+      + vpc_id                                         = "vpc-0996ad4e959b3da71"
+    }
+
+  # aws_subnet.private_c will be created
+  + resource "aws_subnet" "private_c" {
+      + arn                                            = (known after apply)
+      + assign_ipv6_address_on_creation                = false
+      + availability_zone                              = "eu-west-1c"
+      + availability_zone_id                           = (known after apply)
+      + cidr_block                                     = "10.1.13.0/24"
+      + enable_dns64                                   = false
+      + enable_resource_name_dns_a_record_on_launch    = false
+      + enable_resource_name_dns_aaaa_record_on_launch = false
+      + id                                             = (known after apply)
+      + ipv6_cidr_block_association_id                 = (known after apply)
+      + ipv6_native                                    = false
+      + map_public_ip_on_launch                        = false
+      + owner_id                                       = (known after apply)
+      + private_dns_hostname_type_on_launch            = (known after apply)
+      + tags                                           = {
+          + "Name" = "private-c"
+        }
+      + tags_all                                       = {
+          + "Name" = "private-c"
+        }
+      + vpc_id                                         = "vpc-0996ad4e959b3da71"
+    }
+
+  # aws_subnet.public_a will be created
+  + resource "aws_subnet" "public_a" {
+      + arn                                            = (known after apply)
+      + assign_ipv6_address_on_creation                = false
+      + availability_zone                              = "eu-west-1a"
+      + availability_zone_id                           = (known after apply)
+      + cidr_block                                     = "10.1.1.0/24"
+      + enable_dns64                                   = false
+      + enable_resource_name_dns_a_record_on_launch    = false
+      + enable_resource_name_dns_aaaa_record_on_launch = false
+      + id                                             = (known after apply)
+      + ipv6_cidr_block_association_id                 = (known after apply)
+      + ipv6_native                                    = false
+      + map_public_ip_on_launch                        = false
+      + owner_id                                       = (known after apply)
+      + private_dns_hostname_type_on_launch            = (known after apply)
+      + tags                                           = {
+          + "Name" = "public-a"
+        }
+      + tags_all                                       = {
+          + "Name" = "public-a"
+        }
+      + vpc_id                                         = "vpc-0996ad4e959b3da71"
+    }
+
+  # aws_subnet.public_b will be created
+  + resource "aws_subnet" "public_b" {
+      + arn                                            = (known after apply)
+      + assign_ipv6_address_on_creation                = false
+      + availability_zone                              = "eu-west-1b"
+      + availability_zone_id                           = (known after apply)
+      + cidr_block                                     = "10.1.2.0/24"
+      + enable_dns64                                   = false
+      + enable_resource_name_dns_a_record_on_launch    = false
+      + enable_resource_name_dns_aaaa_record_on_launch = false
+      + id                                             = (known after apply)
+      + ipv6_cidr_block_association_id                 = (known after apply)
+      + ipv6_native                                    = false
+      + map_public_ip_on_launch                        = false
+      + owner_id                                       = (known after apply)
+      + private_dns_hostname_type_on_launch            = (known after apply)
+      + tags                                           = {
+          + "Name" = "public-b"
+        }
+      + tags_all                                       = {
+          + "Name" = "public-b"
+        }
+      + vpc_id                                         = "vpc-0996ad4e959b3da71"
+    }
+
+  # aws_subnet.public_c will be created
+  + resource "aws_subnet" "public_c" {
+      + arn                                            = (known after apply)
+      + assign_ipv6_address_on_creation                = false
+      + availability_zone                              = "eu-west-1c"
+      + availability_zone_id                           = (known after apply)
+      + cidr_block                                     = "10.1.3.0/24"
+      + enable_dns64                                   = false
+      + enable_resource_name_dns_a_record_on_launch    = false
+      + enable_resource_name_dns_aaaa_record_on_launch = false
+      + id                                             = (known after apply)
+      + ipv6_cidr_block_association_id                 = (known after apply)
+      + ipv6_native                                    = false
+      + map_public_ip_on_launch                        = false
+      + owner_id                                       = (known after apply)
+      + private_dns_hostname_type_on_launch            = (known after apply)
+      + tags                                           = {
+          + "Name" = "public-c"
+        }
+      + tags_all                                       = {
+          + "Name" = "public-c"
+        }
+      + vpc_id                                         = "vpc-0996ad4e959b3da71"
+    }
+
+Plan: 13 to add, 0 to change, 0 to destroy.

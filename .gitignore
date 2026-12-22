@@ -1,0 +1,13 @@
+
+# Terraform local files and sensitive state
+**/.terraform/
+*.tfstate
+*.tfstate.*
+*.tfplan
+
+# Extensionless binary plans; retain text plan evidence
+module1/lesson4a_terraform/class5_21runs/tfplan-*
+!module1/lesson4a_terraform/class5_21runs/tfplan-*.txt
+
+# Local bootstrap environment
+module1/lesson4a_terraform/class5/bootstrap_state/
